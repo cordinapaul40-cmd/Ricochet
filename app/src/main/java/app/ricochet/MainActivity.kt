@@ -16,7 +16,7 @@ import android.content.res.ColorStateList
 import android.net.Uri
 import android.os.Bundle
 import android.provider.Settings
-import android.text.Layout
+import android.graphics.text.LineBreaker
 import android.util.TypedValue
 import android.view.Gravity
 import android.view.HapticFeedbackConstants
@@ -113,7 +113,7 @@ class MainActivity : Activity() {
         typeface = when (gras) { 2 -> Onde.titre(context); 1 -> Onde.gras(context); else -> Onde.normal(context) }
         // Suit la taille de texte du téléphone, sans dépasser la place disponible
         setTextSize(TypedValue.COMPLEX_UNIT_PX, taille * u * resources.configuration.fontScale.coerceIn(.9f, 1.25f))
-        if (gras == 2) { letterSpacing = -.02f; breakStrategy = Layout.BREAK_STRATEGY_BALANCED }
+        if (gras == 2) { letterSpacing = -.02f; breakStrategy = LineBreaker.BREAK_STRATEGY_BALANCED }
         setLineSpacing(0f, if (gras == 2) 1.08f else 1.22f)
         if (couleur != 0) setTextColor(couleur)
     }

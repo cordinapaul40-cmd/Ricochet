@@ -14,6 +14,7 @@ import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.graphics.Paint
 import android.graphics.drawable.Icon
+import android.graphics.text.LineBreaker
 import android.text.Layout
 import android.text.StaticLayout
 import android.text.TextPaint
@@ -139,6 +140,6 @@ object Dessin {
         val q = TextPaint(Paint.ANTI_ALIAS_FLAG).apply { typeface = f; textSize = taille; color = couleur }
         return StaticLayout.Builder.obtain(s, 0, s.length, q, large).setLineSpacing(0f, 1.1f).setIncludePad(false)
             .setAlignment(if (centre) Layout.Alignment.ALIGN_CENTER else Layout.Alignment.ALIGN_NORMAL)
-            .setBreakStrategy(Layout.BREAK_STRATEGY_BALANCED).build()
+            .setBreakStrategy(LineBreaker.BREAK_STRATEGY_BALANCED).build()
     }
 }
