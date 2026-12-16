@@ -1,0 +1,524 @@
+{
+ "12-16": {
+  "source": "https://fr.wikipedia.org/wiki/16_décembre",
+  "histoires": [
+   {
+    "an": 1773,
+    "dom": "societe",
+    "titre": "Boston jette son thé à la mer",
+    "texte": "Des colons balancent 342 caisses de thé dans le port. Ils refusent une taxe votée sans eux, à Londres."
+   },
+   {
+    "an": 2004,
+    "dom": "quotidien",
+    "titre": "Le viaduc de Millau ouvre",
+    "texte": "Les premières voitures roulent à 270 mètres au-dessus du Tarn."
+   },
+   {
+    "an": 1775,
+    "dom": "arts",
+    "titre": "Jane Austen vient au monde",
+    "texte": "Son premier roman sortira sans son nom, signé « By a Lady »."
+   },
+   {
+    "an": 2020,
+    "dom": "exploration",
+    "titre": "Des morceaux de Lune atterrissent",
+    "texte": "La capsule chinoise Chang’e 5 rapporte des échantillons lunaires sur Terre."
+   },
+   {
+    "an": 1928,
+    "dom": "arts",
+    "titre": "Philip K. Dick naît à Chicago",
+    "texte": "Blade Runner, Total Recall et Minority Report viendront de ses textes."
+   }
+  ],
+  "ricochet": [
+   {
+    "an": 1776,
+    "dom": "societe",
+    "lien": "Conséquence directe",
+    "titre": "L’Amérique se déclare indépendante",
+    "texte": "La guerre a commencé un an plus tôt. Il lui faut un allié puissant."
+   },
+   {
+    "an": 1778,
+    "dom": "exploration",
+    "lien": "Conséquence directe",
+    "titre": "La France entre en guerre",
+    "texte": "Louis XVI aide les insurgés. La facture creuse la dette du royaume."
+   },
+   {
+    "an": 1789,
+    "dom": "societe",
+    "lien": "Y contribue",
+    "titre": "Le roi n’a plus d’argent",
+    "texte": "Il réunit les états généraux pour lever l’impôt. La Révolution commence."
+   },
+   {
+    "an": 1795,
+    "dom": "sciences",
+    "lien": "Conséquence directe",
+    "titre": "La Révolution invente le mètre",
+    "texte": "Une seule mesure pour tous. Elle est encore dans ton tiroir, sur ton mètre ruban."
+   }
+  ]
+ },
+ "12-17": {
+  "source": "https://fr.wikipedia.org/wiki/17_décembre",
+  "histoires": [
+   {
+    "an": 1903,
+    "dom": "sciences",
+    "titre": "Les frères Wright décollent",
+    "texte": "Le premier vol motorisé dure douze secondes et couvre 36 mètres."
+   },
+   {
+    "an": 1813,
+    "dom": "quotidien",
+    "titre": "Parmentier s’éteint",
+    "texte": "Le pharmacien des armées a convaincu les Français de manger des pommes de terre."
+   },
+   {
+    "an": 1989,
+    "dom": "arts",
+    "titre": "Les Simpson arrivent à la télé",
+    "texte": "Le premier épisode diffusé par la Fox se passe à Noël."
+   },
+   {
+    "an": 1946,
+    "dom": "societe",
+    "titre": "La météo passe à la télé",
+    "texte": "Paul Douchy présente le premier bulletin de la télévision française."
+   },
+   {
+    "an": 1980,
+    "dom": "arts",
+    "titre": "La Boum sort au cinéma",
+    "texte": "Le film révèle une inconnue de 14 ans, Sophie Marceau."
+   }
+  ],
+  "ricochet": [
+   {
+    "an": 1909,
+    "dom": "exploration",
+    "lien": "Conséquence directe",
+    "titre": "Blériot traverse la Manche",
+    "texte": "Il relie Calais à Douvres en une trentaine de minutes. L’avion ne connaît plus les frontières."
+   },
+   {
+    "an": 1918,
+    "dom": "societe",
+    "lien": "Y contribue",
+    "titre": "La guerre fabrique des avions par milliers",
+    "texte": "À l’armistice, il reste des usines, des appareils et des pilotes sans emploi."
+   },
+   {
+    "an": 1919,
+    "dom": "exploration",
+    "lien": "Conséquence directe",
+    "titre": "Le courrier prend l’avion",
+    "texte": "Latécoère relie Toulouse au Maroc avec d’anciens pilotes de guerre."
+   },
+   {
+    "an": 1958,
+    "dom": "quotidien",
+    "lien": "Y contribue",
+    "titre": "L’Atlantique se traverse en jet",
+    "texte": "Le Boeing 707 relie New York à Paris. Prendre l’avion devient une habitude."
+   }
+  ]
+ },
+ "12-18": {
+  "source": "https://fr.wikipedia.org/wiki/18_décembre",
+  "histoires": [
+   {
+    "an": 1865,
+    "dom": "societe",
+    "titre": "Les États-Unis abolissent l’esclavage",
+    "texte": "Le 13e amendement entre officiellement dans la Constitution."
+   },
+   {
+    "an": 1994,
+    "dom": "exploration",
+    "titre": "La grotte Chauvet est découverte",
+    "texte": "Trois spéléologues trouvent des fauves peints il y a plus de 30 000 ans."
+   },
+   {
+    "an": 1892,
+    "dom": "arts",
+    "titre": "Casse-Noisette se danse enfin",
+    "texte": "Le ballet de Tchaïkovski est créé à Saint-Pétersbourg. Il deviendra celui de Noël."
+   },
+   {
+    "an": 1970,
+    "dom": "sciences",
+    "titre": "Airbus est créé",
+    "texte": "Français et Allemands s’allient pour concurrencer les avions américains."
+   },
+   {
+    "an": 1944,
+    "dom": "quotidien",
+    "titre": "Le Monde paraît",
+    "texte": "Le premier numéro du journal sort dans Paris tout juste libéré."
+   }
+  ],
+  "ricochet": [
+   {
+    "an": 1868,
+    "dom": "societe",
+    "lien": "Conséquence directe",
+    "titre": "Les anciens esclaves deviennent citoyens",
+    "texte": "Le 14e amendement promet à tous la même protection de la loi."
+   },
+   {
+    "an": 1896,
+    "dom": "societe",
+    "lien": "Y contribue",
+    "titre": "La justice autorise la ségrégation",
+    "texte": "La Cour suprême juge acceptable de séparer, pourvu que ce soit « égal »."
+   },
+   {
+    "an": 1954,
+    "dom": "sciences",
+    "lien": "Conséquence directe",
+    "titre": "La Cour change d’avis",
+    "texte": "L’arrêt Brown s’appuie sur le 14e amendement pour interdire la ségrégation à l’école."
+   },
+   {
+    "an": 1964,
+    "dom": "societe",
+    "lien": "Conséquence directe",
+    "titre": "Le Civil Rights Act est signé",
+    "texte": "La loi interdit la ségrégation dans les lieux publics et à l’embauche."
+   }
+  ]
+ },
+ "12-19": {
+  "source": "https://fr.wikipedia.org/wiki/19_décembre",
+  "histoires": [
+   {
+    "an": 1843,
+    "dom": "arts",
+    "titre": "Dickens publie Un chant de Noël",
+    "texte": "Le vieux Scrooge, avare et grincheux, change de vie en une nuit.",
+    "source": "https://www.history.com/this-day-in-history/a-christmas-carol-is-published"
+   },
+   {
+    "an": 1978,
+    "dom": "quotidien",
+    "titre": "La France tombe en panne",
+    "texte": "Une coupure géante prive d’électricité une grande partie du pays."
+   },
+   {
+    "an": 1951,
+    "dom": "sciences",
+    "titre": "Du gaz jaillit à Lacq",
+    "texte": "Un gisement immense est découvert dans le Béarn."
+   },
+   {
+    "an": 1965,
+    "dom": "societe",
+    "titre": "De Gaulle est réélu",
+    "texte": "C’est la première élection présidentielle au suffrage universel direct de la Ve République."
+   },
+   {
+    "an": 1915,
+    "dom": "arts",
+    "titre": "Édith Piaf naît à Paris",
+    "texte": "La future « môme » s’appelle encore Édith Giovanna Gassion."
+   }
+  ],
+  "ricochet": [
+   {
+    "an": 1848,
+    "dom": "arts",
+    "lien": "Y contribue",
+    "titre": "La reine pose devant son sapin",
+    "texte": "Un journal montre Victoria autour de l’arbre en famille. Les Britanniques l’imitent."
+   },
+   {
+    "an": 1870,
+    "dom": "societe",
+    "lien": "Y contribue",
+    "titre": "Noël devient férié aux États-Unis",
+    "texte": "La fête de famille gagne l’Amérique, jusque dans la loi."
+   },
+   {
+    "an": 1931,
+    "dom": "quotidien",
+    "lien": "Y contribue",
+    "titre": "Coca-Cola dessine son père Noël",
+    "texte": "La marque n’invente pas le costume rouge, mais ses affiches l’installent partout."
+   },
+   {
+    "an": 2026,
+    "dom": "quotidien",
+    "lien": "Y contribue",
+    "titre": "Ton réveillon",
+    "texte": "Un sapin, un repas de famille, un bonhomme en rouge : tout vient en partie de là."
+   }
+  ]
+ },
+ "12-20": {
+  "source": "https://fr.wikipedia.org/wiki/20_décembre",
+  "histoires": [
+   {
+    "an": 1812,
+    "dom": "arts",
+    "titre": "Les frères Grimm publient leurs contes",
+    "texte": "Blanche-Neige, Raiponce et Hansel et Gretel sont dans le premier volume."
+   },
+   {
+    "an": 2011,
+    "dom": "exploration",
+    "titre": "Deux planètes de la taille de la Terre",
+    "texte": "Kepler-20e et Kepler-20f sont les premières de cette taille repérées hors du Système solaire."
+   },
+   {
+    "an": 1848,
+    "dom": "societe",
+    "titre": "L’esclavage est aboli à La Réunion",
+    "texte": "Le 20 décembre y est toujours un jour férié."
+   },
+   {
+    "an": 1975,
+    "dom": "quotidien",
+    "titre": "TF1 passe à la couleur",
+    "texte": "La chaîne fête ça par un feu d’artifice tiré de la tour Eiffel."
+   },
+   {
+    "an": 1590,
+    "dom": "sciences",
+    "titre": "Ambroise Paré s’éteint",
+    "texte": "Le chirurgien a remplacé l’huile bouillante par des soins plus doux."
+   }
+  ],
+  "ricochet": [
+   {
+    "an": 1823,
+    "dom": "arts",
+    "lien": "Conséquence directe",
+    "titre": "Les contes passent en anglais",
+    "texte": "La traduction, illustrée, vise directement les enfants."
+   },
+   {
+    "an": 1893,
+    "dom": "arts",
+    "lien": "Conséquence directe",
+    "titre": "Hansel et Gretel devient un opéra",
+    "texte": "Humperdinck en fait un succès qu’on joue encore à Noël."
+   },
+   {
+    "an": 1937,
+    "dom": "arts",
+    "lien": "Conséquence directe",
+    "titre": "Disney anime Blanche-Neige",
+    "texte": "C’est son premier long-métrage. Beaucoup lui prédisaient la ruine."
+   },
+   {
+    "an": 1955,
+    "dom": "quotidien",
+    "lien": "Y contribue",
+    "titre": "Un château ouvre en Californie",
+    "texte": "Les contes financent les films, et les films un parc : Disneyland."
+   }
+  ]
+ },
+ "12-21": {
+  "source": "https://fr.wikipedia.org/wiki/21_décembre",
+  "histoires": [
+   {
+    "an": 1968,
+    "dom": "exploration",
+    "titre": "Apollo 8 part vers la Lune",
+    "texte": "Pour la première fois, des humains quittent l’orbite terrestre."
+   },
+   {
+    "an": 1937,
+    "dom": "arts",
+    "titre": "Blanche-Neige fait sa première",
+    "texte": "Le premier long-métrage d’animation de Disney est projeté en Californie."
+   },
+   {
+    "an": 1911,
+    "dom": "quotidien",
+    "titre": "La bande à Bonnot braque en voiture",
+    "texte": "C’est le premier braquage connu avec fuite en automobile."
+   },
+   {
+    "an": 1823,
+    "dom": "sciences",
+    "titre": "Jean-Henri Fabre vient au monde",
+    "texte": "Il passera sa vie à observer les insectes, et à les raconter."
+   },
+   {
+    "an": 1985,
+    "dom": "societe",
+    "titre": "Les Restos du Cœur ouvrent",
+    "texte": "Un des premiers centres est inauguré à Gennevilliers, sur une idée de Coluche."
+   }
+  ],
+  "ricochet": [
+   {
+    "an": 1970,
+    "dom": "societe",
+    "lien": "Y contribue",
+    "titre": "Le premier Jour de la Terre",
+    "texte": "La photo du lever de Terre prise par l’équipage a marqué les esprits."
+   },
+   {
+    "an": 1972,
+    "dom": "societe",
+    "lien": "Y contribue",
+    "titre": "L’écologie entre à l’ONU",
+    "texte": "Stockholm accueille le premier grand sommet sur l’environnement."
+   },
+   {
+    "an": 1987,
+    "dom": "sciences",
+    "lien": "Y contribue",
+    "titre": "Le monde protège l’ozone",
+    "texte": "Le protocole de Montréal bannit peu à peu les gaz qui détruisent la couche d’ozone."
+   },
+   {
+    "an": 2015,
+    "dom": "societe",
+    "lien": "Y contribue",
+    "titre": "Paris signe pour le climat",
+    "texte": "Presque tous les pays s’engagent à limiter le réchauffement."
+   }
+  ]
+ },
+ "12-22": {
+  "source": "https://fr.wikipedia.org/wiki/22_décembre",
+  "histoires": [
+   {
+    "an": 1895,
+    "dom": "sciences",
+    "titre": "Röntgen photographie des os",
+    "texte": "Il radiographie la main de sa femme, Anna Bertha. On voit même son alliance.",
+    "source": "https://www.pbs.org/newshour/health/i-have-seen-my-death-how-the-world-discovered-the-x-ray"
+   },
+   {
+    "an": 1789,
+    "dom": "societe",
+    "titre": "La France se découpe en départements",
+    "texte": "L’Assemblée décide de remplacer les vieilles provinces."
+   },
+   {
+    "an": 1938,
+    "dom": "exploration",
+    "titre": "Un poisson « disparu » refait surface",
+    "texte": "Marjorie Courtenay-Latimer repère un cœlacanthe. On le croyait éteint depuis 66 millions d’années."
+   },
+   {
+    "an": 1894,
+    "dom": "arts",
+    "titre": "Debussy surprend Paris",
+    "texte": "Son Prélude à l’après-midi d’un faune est joué pour la première fois."
+   },
+   {
+    "an": 1960,
+    "dom": "arts",
+    "titre": "Jean-Michel Basquiat naît à Brooklyn",
+    "texte": "Il passera des murs de New York aux plus grands musées."
+   }
+  ],
+  "ricochet": [
+   {
+    "an": 1896,
+    "dom": "sciences",
+    "lien": "Conséquence directe",
+    "titre": "Becquerel découvre la radioactivité",
+    "texte": "Il cherchait un lien avec les rayons X. Il trouve autre chose."
+   },
+   {
+    "an": 1898,
+    "dom": "sciences",
+    "lien": "Conséquence directe",
+    "titre": "Les Curie découvrent deux éléments",
+    "texte": "Le polonium et le radium se cachaient dans un minerai, la pechblende."
+   },
+   {
+    "an": 1953,
+    "dom": "sciences",
+    "lien": "Y contribue",
+    "titre": "L’ADN révèle sa forme",
+    "texte": "Un cliché aux rayons X de l’équipe de Rosalind Franklin met sur la piste de la double hélice."
+   },
+   {
+    "an": 1971,
+    "dom": "quotidien",
+    "lien": "Conséquence directe",
+    "titre": "Le premier scanner médical",
+    "texte": "Des rayons X et un ordinateur : on voit l’intérieur du corps en tranches."
+   }
+  ]
+ },
+ "12-23": {
+  "source": "https://fr.wikipedia.org/wiki/23_décembre",
+  "histoires": [
+   {
+    "an": 1947,
+    "dom": "sciences",
+    "titre": "Le transistor fait ses preuves",
+    "texte": "Trois chercheurs des laboratoires Bell montrent leur invention à leurs chefs."
+   },
+   {
+    "an": 1986,
+    "dom": "exploration",
+    "titre": "Le tour du monde sans escale",
+    "texte": "L’avion Voyager se pose après neuf jours de vol, sans ravitaillement."
+   },
+   {
+    "an": 1790,
+    "dom": "arts",
+    "titre": "Champollion vient au monde",
+    "texte": "Il déchiffrera les hiéroglyphes à 31 ans."
+   },
+   {
+    "an": 1985,
+    "dom": "societe",
+    "titre": "Les époux deviennent égaux",
+    "texte": "La loi donne enfin aux femmes le même pouvoir sur les biens du couple."
+   },
+   {
+    "an": 1865,
+    "dom": "quotidien",
+    "titre": "Quatre pays partagent leurs pièces",
+    "texte": "France, Belgique, Suisse et Italie créent une union monétaire, bien avant l’euro."
+   }
+  ],
+  "ricochet": [
+   {
+    "an": 1954,
+    "dom": "quotidien",
+    "lien": "Conséquence directe",
+    "titre": "La radio tient dans la poche",
+    "texte": "Le Regency TR-1 est le premier poste à transistors vendu au public."
+   },
+   {
+    "an": 1958,
+    "dom": "sciences",
+    "lien": "Conséquence directe",
+    "titre": "Kilby grave un circuit entier",
+    "texte": "Plusieurs composants sur un seul morceau : la puce est née."
+   },
+   {
+    "an": 1971,
+    "dom": "sciences",
+    "lien": "Conséquence directe",
+    "titre": "Intel vend un microprocesseur",
+    "texte": "Le 4004 réunit 2 300 transistors. C’est un ordinateur sur une puce."
+   },
+   {
+    "an": 2007,
+    "dom": "quotidien",
+    "lien": "Conséquence directe",
+    "titre": "L’iPhone change nos poches",
+    "texte": "Ton téléphone contient aujourd’hui des milliards de transistors."
+   }
+  ]
+ }
+}
