@@ -60,5 +60,12 @@ adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; adb pull /sdcard/u.xml
 adb shell input swipe $((L*85/100)) $((H/2)) $((L*15/100)) $((H/2)) 200; sleep 3; cap 20-accueil-2
 R=$(adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; adb pull /sdcard/u.xml u.xml >/dev/null 2>&1; grep -oE 'content-desc="Répondre [0-9]+"' u.xml | head -1 | sed 's/content-desc="//;s/"//')
 echo "question : $R"; [ -n "$R" ] && { toucher "$R"; sleep 3; cap 21-question-repondue; }
+# d'autres dates : un jour écrit, puis un jour sans contenu
+adb root >/dev/null; sleep 3; adb shell settings put global auto_time 0
+adb shell date 010509002027.00 >/dev/null; adb shell am broadcast -a android.intent.action.TIME_SET >/dev/null; sleep 2
+adb shell am force-stop $P; adb shell am start -W -n $P/.MainActivity >/dev/null; sleep 3; cap 22-cinq-janvier
+toucher "Faire ricocher"; sleep 4; cap 23-ricochet-janvier
+adb shell input keyevent HOME; sleep 3; adb shell input swipe $((L*85/100)) $((H/2)) $((L*15/100)) $((H/2)) 200; sleep 3; cap 24-question-janvier
+adb shell date 030109002027.00 >/dev/null; adb shell am force-stop $P; adb shell am start -W -n $P/.MainActivity >/dev/null; sleep 3; cap 25-mars-sans-contenu
 adb logcat -d -s AndroidRuntime:E > captures/plantages.txt; cat captures/plantages.txt
 ! grep -q "Process: $P" captures/plantages.txt

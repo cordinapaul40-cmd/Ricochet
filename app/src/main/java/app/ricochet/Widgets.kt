@@ -23,7 +23,8 @@ class Question(val histoire: Histoire, val choix: List<Int>, val reponse: Int?) 
 
     companion object {
         fun duMoment(c: Context): Question {
-            val jours = Histoires.parus(c, max = 10).ifEmpty { listOf(Histoires.du(c).cle) }
+            // la veille et avant : les histoires du jour sont déjà affichées partout
+            val jours = Histoires.parus(c, LocalDate.now().minusDays(1), 10).ifEmpty { listOf(Histoires.du(c).cle) }
             val h = jours.flatMap { Histoires.jour(c, it).histoires }
             val n = LocalDate.now().toEpochDay() * 5 + Creneaux.index(c, 5)
             val x = h[Math.floorMod(n * 7, h.size.toLong()).toInt()]
@@ -39,17 +40,17 @@ class Modele(val nom: String, val classe: Class<out AppWidgetProvider>, val l: I
 
 object Widgets {
     val modeles = listOf(
-        Modele("Onde ronde", WidgetRonde::class.java, 165, 165) { c, l, h -> image(c, l, h, R.layout.widget_rond, Dessin::ronde) },
-        Modele("Coin d’onde", WidgetQuart::class.java, 165, 165) { c, l, h -> image(c, l, h, R.layout.widget_image, Dessin::quart) },
-        Modele("Histoire", WidgetLarge::class.java, 350, 165) { c, l, h -> image(c, l, h, R.layout.widget_image, Dessin::large) },
+        Modele("Onde ronde", WidgetRonde::class.java, 165, 165) { c, l, h -> image(c, l, h, R.layout.widget_rond, 2, Dessin::ronde) },
+        Modele("Coin d’onde", WidgetQuart::class.java, 165, 165) { c, l, h -> image(c, l, h, R.layout.widget_image, 1, Dessin::quart) },
+        Modele("Histoire", WidgetLarge::class.java, 350, 165) { c, l, h -> image(c, l, h, R.layout.widget_image, 0, Dessin::large) },
         Modele("Question", WidgetEnigme::class.java, 350, 165, ::question),
         Modele("Mes ondes", WidgetCollection::class.java, 350, 80, ::collection),
     )
 
     private fun px(c: Context, dp: Int) = (dp * c.resources.displayMetrics.density).toInt()
 
-    private fun image(c: Context, l: Int, h: Int, mise: Int, dessin: (Context, Histoire, Int, Int) -> Bitmap): RemoteViews {
-        val hs = Histoires.du(c).histoires; val i = Creneaux.index(c, hs.size); val x = hs[i]
+    private fun image(c: Context, l: Int, h: Int, mise: Int, decalage: Int, dessin: (Context, Histoire, Int, Int) -> Bitmap): RemoteViews {
+        val hs = Histoires.du(c).histoires; val i = (Creneaux.index(c, hs.size) + decalage) % hs.size; val x = hs[i]
         return RemoteViews(c.packageName, mise).apply {
             setImageViewBitmap(R.id.image, dessin(c, x, l, h))
             setContentDescription(R.id.image, "${x.an}. ${x.titre}. ${x.texte}")
