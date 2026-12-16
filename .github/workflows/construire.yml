@@ -72,6 +72,14 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: captures, path: captures }
+      - name: Déposer les captures sur une branche à part
+        if: always() && github.ref != 'refs/heads/main'
+        run: |
+          cd captures; python3 -m pip install -q pillow
+          python3 -c "import glob;from PIL import Image;[Image.open(f).convert('RGB').reduce(2).save(f[:-3]+'jpg',quality=82) for f in glob.glob('*.png')]"
+          rm -f *.png; git init -q -b captures; git add -A
+          git -c user.name=robot -c user.email=robot@users.noreply.github.com commit -qm "Captures ${{ github.run_number }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" captures
 
   publier:
     needs: essayer
