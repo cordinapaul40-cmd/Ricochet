@@ -1,0 +1,14 @@
+Starting: Intent { cmp=app.ricochet/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: app.ricochet/.MainActivity
+TotalTime: 5343
+WaitTime: 5411
+Complete
+Starting: Intent { cmp=app.ricochet/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: app.ricochet/.MainActivity
+TotalTime: 2771
+WaitTime: 2876
+Complete
