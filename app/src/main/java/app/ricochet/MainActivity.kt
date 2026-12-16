@@ -376,14 +376,14 @@ class MainActivity : Activity() {
         if (ecran != Ecran.ONDES || onde.passage != null || onde.grille != 1f) return
         val i = onde.cellules.indexOfFirst { hypot(it.x - x, it.y - y) < it.r + 6 }
         if (i < 0) return
-        if (i < jour.histoires.size) { versJour(i); return }
+        if (i < jour.histoires.size) { rouvrir(i); return }
         val h = Histoires.parId(this, idsCellules[i]) ?: return
         onde.choisie = i; onde.elan = .9f; quoi.text = h.titre; detail.text = h.texte
         vue.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK); vue.reveiller()
     }
 
-    private fun versJour() = versJour(onde.courant())
-    private fun versJour(i: Int) {
+    private fun versJour() = rouvrir(onde.courant())
+    private fun rouvrir(i: Int) {
         if (ecran == Ecran.JOUR || onde.passage != null || onde.grille != 0f && onde.grille != 1f) return
         val avant = ecran; quitter(avant); teinter(jour.histoires[i].palette)
         onde.p = i.toFloat(); onde.but = i; onde.v = 0f
