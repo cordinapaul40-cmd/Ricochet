@@ -6,13 +6,13 @@
     "an": 1773,
     "dom": "societe",
     "titre": "Boston jette son thé à la mer",
-    "texte": "Des colons balancent 342 caisses de thé dans le port. Ils refusent une taxe votée sans eux, à Londres."
+    "texte": "Des colons balancent 342 caisses de thé dans le port. Ils refusent une taxe votée sans eux, à Londres."
    },
    {
     "an": 2004,
     "dom": "quotidien",
     "titre": "Le viaduc de Millau ouvre",
-    "texte": "Les premières voitures roulent à 270 mètres au-dessus du Tarn."
+    "texte": "Les premières voitures roulent à 270 mètres au-dessus du Tarn."
    },
    {
     "an": 1775,
@@ -24,7 +24,7 @@
     "an": 2020,
     "dom": "exploration",
     "titre": "Des morceaux de Lune atterrissent",
-    "texte": "La capsule chinoise Chang’e 5 rapporte des échantillons lunaires sur Terre."
+    "texte": "La capsule chinoise Chang’e 5 rapporte des échantillons lunaires sur Terre."
    },
    {
     "an": 1928,
@@ -71,7 +71,7 @@
     "an": 1903,
     "dom": "sciences",
     "titre": "Les frères Wright décollent",
-    "texte": "Le premier vol motorisé dure douze secondes et couvre 36 mètres."
+    "texte": "Le premier vol motorisé dure douze secondes et couvre 36 mètres."
    },
    {
     "an": 1813,
@@ -95,7 +95,7 @@
     "an": 1980,
     "dom": "arts",
     "titre": "La Boum sort au cinéma",
-    "texte": "Le film révèle une inconnue de 14 ans, Sophie Marceau."
+    "texte": "Le film révèle une inconnue de 14 ans, Sophie Marceau."
    }
   ],
   "ricochet": [
@@ -125,7 +125,7 @@
     "dom": "quotidien",
     "lien": "Y contribue",
     "titre": "L’Atlantique se traverse en jet",
-    "texte": "Le Boeing 707 relie New York à Paris. Prendre l’avion devient une habitude."
+    "texte": "Le Boeing 707 relie New York à Paris. Prendre l’avion devient une habitude."
    }
   ]
  },
@@ -142,7 +142,7 @@
     "an": 1994,
     "dom": "exploration",
     "titre": "La grotte Chauvet est découverte",
-    "texte": "Trois spéléologues trouvent des fauves peints il y a plus de 30 000 ans."
+    "texte": "Trois spéléologues trouvent des fauves peints il y a plus de 30 000 ans."
    },
    {
     "an": 1892,
@@ -279,12 +279,12 @@
     "an": 1848,
     "dom": "societe",
     "titre": "L’esclavage est aboli à La Réunion",
-    "texte": "Le 20 décembre y est toujours un jour férié."
+    "texte": "Le 20 décembre y est toujours un jour férié."
    },
    {
     "an": 1975,
     "dom": "quotidien",
-    "titre": "TF1 passe à la couleur",
+    "titre": "TF1 passe à la couleur",
     "texte": "La chaîne fête ça par un feu d’artifice tiré de la tour Eiffel."
    },
    {
@@ -331,7 +331,7 @@
    {
     "an": 1968,
     "dom": "exploration",
-    "titre": "Apollo 8 part vers la Lune",
+    "titre": "Apollo 8 part vers la Lune",
     "texte": "Pour la première fois, des humains quittent l’orbite terrestre."
    },
    {
@@ -410,7 +410,7 @@
     "an": 1938,
     "dom": "exploration",
     "titre": "Un poisson « disparu » refait surface",
-    "texte": "Marjorie Courtenay-Latimer repère un cœlacanthe. On le croyait éteint depuis 66 millions d’années."
+    "texte": "Marjorie Courtenay-Latimer repère un cœlacanthe. On le croyait éteint depuis 66 millions d’années."
    },
    {
     "an": 1894,
@@ -475,7 +475,7 @@
     "an": 1790,
     "dom": "arts",
     "titre": "Champollion vient au monde",
-    "texte": "Il déchiffrera les hiéroglyphes à 31 ans."
+    "texte": "Il déchiffrera les hiéroglyphes à 31 ans."
    },
    {
     "an": 1985,
@@ -496,7 +496,7 @@
     "dom": "quotidien",
     "lien": "Conséquence directe",
     "titre": "La radio tient dans la poche",
-    "texte": "Le Regency TR-1 est le premier poste à transistors vendu au public."
+    "texte": "Le Regency TR-1 est le premier poste à transistors vendu au public."
    },
    {
     "an": 1958,
@@ -510,7 +510,7 @@
     "dom": "sciences",
     "lien": "Conséquence directe",
     "titre": "Intel vend un microprocesseur",
-    "texte": "Le 4004 réunit 2 300 transistors. C’est un ordinateur sur une puce."
+    "texte": "Le 4004 réunit 2 300 transistors. C’est un ordinateur sur une puce."
    },
    {
     "an": 2007,

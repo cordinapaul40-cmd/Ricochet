@@ -151,8 +151,8 @@ class MainActivity : Activity() {
         racine.clipChildren = false
 
         val basNav = bas + px(6f)
-        val basTexte = basNav + px(70f)
-        val hautTexte = px(onde.cy + 238f)
+        val basTexte = basNav + px(76f)
+        val hautTexte = px(onde.cy + 234f)
         fun zone(h: Int, b: Int) = FrameLayout.LayoutParams(-1, hauteurPx - h - b).apply { topMargin = h; leftMargin = px(26f); rightMargin = px(26f) }
 
         val boutons = mutableListOf<TextView>()
@@ -228,7 +228,7 @@ class MainActivity : Activity() {
         bouton = pilule("", b.coeur, -1) { basculerEncart() }
         verrou = colonne().apply {
             mettre(texte("Sur ton écran de verrouillage", 23f, 2, b.encre).apply { gravity = Gravity.CENTER; isAccessibilityHeading = true })
-            mettre(texte("L’encart garde l’anecdote affichée et change cinq fois par jour. Le fond vivant en fait ton fond d’écran.", 17f, 0, b.encre).apply { gravity = Gravity.CENTER }, marge = 12f)
+            mettre(texte("L’encart garde l’anecdote affichée. Le fond vivant en fait ton fond d’écran.", 17f, 0, b.encre).apply { gravity = Gravity.CENTER }, marge = 12f)
             addView(View(context), LinearLayout.LayoutParams(1, 0, 1f))
             mettre(bouton, h = px(56f)); mettre(pilule("Choisir le fond vivant", b.doux, b.encre) { choisirFond() }, h = px(56f), marge = 10f)
             visibility = View.INVISIBLE

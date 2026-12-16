@@ -1,5 +1,5 @@
 """Écrit app/src/main/assets/histoires.json et vérifie chaque texte."""
-import json, pathlib, sys
+import json, pathlib, re, sys
 S, Q, A, C, E = "societe", "quotidien", "arts", "sciences", "exploration"
 D, Y = "Conséquence directe", "Y contribue"
 J = {
@@ -91,7 +91,7 @@ nb = " "
 def typo(t):
     t = t.replace("'", "’").replace("« ", "«" + nb).replace(" »", nb + "»")
     for s in "?!:;": t = t.replace(" " + s, nb + s)
-    return t
+    return re.sub(r"(\d) (?=\w)", "\\1" + nb, t)
 out, err = {}, []
 for j, (hs, rs) in J.items():
     m, d = j.split("-")

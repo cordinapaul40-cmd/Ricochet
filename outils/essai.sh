@@ -30,10 +30,16 @@ adb shell dumpsys gfxinfo $P | grep -E "Total frames|Janky|percentile" > capture
 adb shell pm grant $P android.permission.POST_NOTIFICATIONS
 toucher "Afficher l’encart"; sleep 3; cap 10-encart-allume
 adb shell cmd statusbar expand-notifications; sleep 3; cap 11-volet; adb shell cmd statusbar collapse; sleep 1
-adb shell input keyevent SLEEP; sleep 2; adb shell input keyevent WAKEUP; sleep 3; cap 12-ecran-verrouille
-toucher Développer; toucher Expand; sleep 2; cap 13-encart-ouvert
+adb shell locksettings set-disabled false
+verrouiller() { adb shell input keyevent SLEEP; sleep 2; adb shell input keyevent WAKEUP; sleep 3; }
+verrouiller; cap 12-ecran-verrouille
+toucher Expand; sleep 2; cap 13-encart-ouvert
 toucher Suivante; sleep 3; cap 14-encart-suivante
-adb shell wm dismiss-keyguard; sleep 2
-adb shell am start -n $P/.MainActivity >/dev/null; sleep 2; toucher Verrouillage; sleep 3; toucher "Choisir le fond vivant"; sleep 5; cap 15-fond-apercu
+adb shell wm dismiss-keyguard; sleep 2; adb shell input swipe $((L/2)) $((H*80/100)) $((L/2)) $((H*20/100)) 200; sleep 2
+adb shell am start -n $P/.MainActivity >/dev/null; sleep 3; toucher Verrouillage; sleep 3; toucher "Choisir le fond vivant"; sleep 5
+toucher "Set wallpaper"; sleep 3; cap 15-fond-choix
+toucher "Home and lock screens"; toucher "Home screen and lock screen"; sleep 4
+adb shell am start -n $P/.MainActivity >/dev/null; sleep 3; toucher Verrouillage; sleep 3; toucher "Retirer l’encart"; sleep 1
+verrouiller; cap 16-fond-verrouille
 adb logcat -d -s AndroidRuntime:E > captures/plantages.txt; cat captures/plantages.txt
 ! grep -q "Process: $P" captures/plantages.txt
