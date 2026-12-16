@@ -60,6 +60,8 @@ adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; adb pull /sdcard/u.xml
 adb shell input swipe $((L*85/100)) $((H/2)) $((L*15/100)) $((H/2)) 200; sleep 3; cap 20-accueil-2
 R=$(adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; adb pull /sdcard/u.xml u.xml >/dev/null 2>&1; grep -oE 'content-desc="Répondre [0-9]+"' u.xml | head -1 | sed 's/content-desc="//;s/"//')
 echo "question : $R"; [ -n "$R" ] && { toucher "$R"; sleep 3; cap 21-question-repondue; }
+adb root >/dev/null; sleep 3; echo "LIVRAISON : $(adb shell ls -l /data/data/$P/files/histoires.json) $(adb logcat -d -s Ricochet | tail -2 | tr '\n' ' ')"
+adb shell "echo abime > /data/data/$P/files/histoires.json"; adb shell am force-stop $P; adb shell am start -W -n $P/.MainActivity >/dev/null; sleep 3; echo "LIVRAISON abîmée : $(adb shell pidof $P)"
 # d'autres dates : un jour écrit, puis un jour sans contenu
 adb root >/dev/null; sleep 3; adb shell settings put global auto_time 0
 adb shell date 010509002027.00 >/dev/null; adb shell am broadcast -a android.intent.action.TIME_SET >/dev/null; sleep 2

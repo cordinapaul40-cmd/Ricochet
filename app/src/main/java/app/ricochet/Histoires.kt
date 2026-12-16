@@ -43,12 +43,15 @@ data class Histoire(
 class Jour(val cle: String, val source: String, val histoires: List<Histoire>, val ricochet: List<Histoire>, val rejoue: Boolean)
 
 object Histoires {
-    private var json: JSONObject? = null
+    @Volatile private var json: JSONObject? = null
     private val formatCle = DateTimeFormatter.ofPattern("MM-dd")
 
-    private fun tout(c: Context): JSONObject = json ?: JSONObject(
+    private fun tout(c: Context): JSONObject = json ?: (Livraison.recues(c) ?: JSONObject(
         c.applicationContext.assets.open("histoires.json").bufferedReader().use { it.readText() }
-    ).also { json = it }
+    )).also { json = it }
+
+    /** Relit les histoires à la prochaine demande. */
+    fun oublier() { json = null }
 
     private fun liste(a: JSONArray, cle: String, prefixe: String) = List(a.length()) { i ->
         val o = a.getJSONObject(i)

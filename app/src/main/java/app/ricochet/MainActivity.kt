@@ -86,7 +86,7 @@ class MainActivity : Activity() {
         val i = b.windowInsets.getInsetsIgnoringVisibility(WindowInsets.Type.systemBars() or WindowInsets.Type.displayCutout())
         haut = i.top; bas = i.bottom; u = b.bounds.width() / 390f
         construire(b.bounds.height())
-        Encart.toutActualiser(this); Widgets.apercus(this)
+        Encart.toutActualiser(this); Widgets.apercus(this); Livraison.programmer(this)
         ouvrirDepuis(intent)
     }
 
