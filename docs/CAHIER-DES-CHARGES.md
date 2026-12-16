@@ -99,14 +99,15 @@ Limites des notifications : une zone libre d'environ 48 dp repliée et 252 dp d�
 
 - **Kotlin natif, sans bibliothèque ajoutée** : appli légère, rien à mettre à jour en dehors d'Android.
 - **Un seul moteur d'ondes** (`Onde.kt`) dessine l'écran, le fond vivant et les images de l'encart. Il s'arrête dès que rien ne bouge, pour la batterie.
-- **Contenu séparé du code** : les histoires s'écrivent dans `outils/contenu.py`, qui vérifie l'ordre des dates et la longueur des textes.
+- **Contenu séparé du code** : les histoires s'écrivent dans `outils/histoires/`, et `outils/contenu.py` vérifie l'ordre des dates et la longueur des textes.
+- **Jamais de jour à venir** : toutes les histoires sont dans l'appli, pour marcher hors ligne, mais chacune n'apparaît qu'à sa date. Une date sans contenu rejoue un jour déjà paru.
 - **GitHub Actions** : construction, essai complet sur un téléphone virtuel, puis publication de l'APK. La clé de signature est créée au premier passage et gardée dans une version « brouillon », visible par toi seul.
 
 ## 7. Contenu
 
 Cinq histoires par jour : 30 jours font 150 histoires et 30 ricochets. On s'arrête là pour juger, puis on complète mois par mois.
 
-1. Chaque texte : date vérifiée, deux sources, relecture. Les huit premiers jours n'ont pour l'instant qu'une source par histoire.
+1. Chaque texte : date vérifiée, deux sources, relecture. Pour l'instant, une seule source par histoire. Un « ? » devant l'année signale une date à recouper ; les rebonds sont aussi à relire.
 2. Images éventuelles : Wikimedia Commons, avec auteur et licence.
 3. On ne reprend aucun texte ni image de MEMO.
 
@@ -114,7 +115,8 @@ Cinq histoires par jour : 30 jours font 150 histoires et 30 ricochets. On s'arr�
 
 | Étape | Résultat |
 |---|---|
-| 1. Socle (fait) | Aujourd'hui, Ricochet, Mes ondes, encart, fond vivant, 8 jours de contenu |
-| 2. Mémoire | Réviser, anneaux qui s'ajoutent quand on retient |
-| 3. Présence | Widgets d'accueil et de verrouillage, notifications du midi et du soir |
-| 4. Contenu | 30 jours complets |
+| 1. Socle (fait) | Aujourd'hui, Ricochet, Mes ondes, encart, fond vivant |
+| 2. Widgets (fait) | Onde ronde, coin d'onde, histoire, question, mes ondes |
+| 3. Mémoire | Réviser, anneaux qui s'ajoutent quand on retient |
+| 4. Notifications | Le ricochet à midi, l'anecdote à raconter le soir |
+| En continu | Un nouveau mois d'histoires avant la fin du précédent (écrit jusqu'au 31 janvier 2027) |

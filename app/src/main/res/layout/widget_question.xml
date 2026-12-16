@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/widget_coins" android:clipToOutline="true">
+    <ImageView android:id="@+id/image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="64dp" android:layout_gravity="bottom" android:orientation="horizontal" android:paddingStart="14dp" android:paddingEnd="14dp" android:paddingBottom="14dp">
+        <TextView android:id="@+id/choix0" style="@android:style/Widget.Material.Button.Borderless" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="5dp" android:background="@drawable/widget_bouton" android:gravity="center" android:fontFamily="sans-serif-medium" android:textColor="#FFFFFFFF" android:textSize="18sp" />
+        <TextView android:id="@+id/choix1" style="@android:style/Widget.Material.Button.Borderless" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginStart="5dp" android:background="@drawable/widget_bouton" android:gravity="center" android:fontFamily="sans-serif-medium" android:textColor="#FFFFFFFF" android:textSize="18sp" />
+    </LinearLayout>
+</FrameLayout>

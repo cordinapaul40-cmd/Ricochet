@@ -1,0 +1,279 @@
+# 01-01
+1818|A|Frankenstein est publié|Mary Shelley a imaginé l'histoire à 18 ans. Son nom ne figure pas sur le livre.
+2002|Q|L'euro arrive dans les poches|Douze pays changent de monnaie la même nuit.
+1804|S|Haïti devient indépendant|D'anciens esclaves ont vaincu l'armée de Napoléon.
+1892|E|Ellis Island ouvre|Des millions de migrants entreront en Amérique par cette île, face à New York.
+?1801|C|Cérès est découverte|Giuseppe Piazzi repère le premier astre de la ceinture d'astéroïdes.
+> 1920|A|Y|Le mot « robot » est inventé|Dans une pièce tchèque, des créatures fabriquées par l'homme se révoltent.
+> 1931|A|D|Le monstre a un visage|Boris Karloff lui donne son front plat et ses boulons au cou.
+> 1968|C|Y|HAL refuse d'obéir|Dans 2001, l'Odyssée de l'espace, la créature est devenue un ordinateur.
+# 01-02
+1959|E|Luna 1 quitte la Terre|La sonde soviétique est le premier objet humain à échapper à l'attraction terrestre.
+1941|A|Le capitaine Haddock apparaît|Tintin le rencontre dans Le Crabe aux pinces d'or.
+1860|C|Une planète qui n'existe pas|Le Verrier annonce Vulcain, entre Mercure et le Soleil. Personne ne la trouvera.
+1492|S|Grenade se rend|Le dernier royaume musulman d'Espagne tombe. La même année, Colomb prend la mer.
+1974|Q|L'Amérique lève le pied|Pour économiser l'essence, Nixon limite la vitesse à 55 miles à l'heure.
+> 1961|E|D|Gagarine fait le tour de la Terre|Les Soviétiques envoient le premier homme dans l'espace.
+> 1969|S|D|Les Américains marchent sur la Lune|Dépassés au départ, ils gagnent la course.
+> 2019|E|Y|Une sonde explore la face cachée|La Chine pose Chang'e 4 là où personne n'était allé.
+# 01-03
+1868|S|Le Japon change d'époque|L'empereur Meiji reprend le pouvoir aux shoguns et ouvre le pays.
+1749|Q|Un journal danois paraît|Le Berlingske est l'un des plus vieux quotidiens encore publiés.
+1959|E|L'Alaska devient un État|C'est le 49e des États-Unis, achetés aux Russes 92 ans plus tôt.
+?1977|C|Apple devient une entreprise|Jobs et Wozniak quittent le garage avec un nouvel associé.
+?1892|A|Tolkien vient au monde|Le père du Seigneur des anneaux naît en Afrique du Sud.
+> 1872|Q|D|Le premier train japonais roule|Il relie Tokyo à Yokohama, avec l'aide d'ingénieurs anglais.
+> 1905|S|D|Le Japon bat la Russie|En moins de quarante ans, le pays s'est doté d'une armée moderne.
+> 1964|E|Y|Le Shinkansen file à 210 km/h|Le premier train à grande vitesse du monde inspirera le TGV.
+# 01-04
+?1809|C|Louis Braille vient au monde|Il perdra la vue à 3 ans, en jouant avec un outil de son père.
+1853|S|Solomon Northup est libre|Né libre, il a été réduit en esclavage pendant douze ans. Il en fera un livre.
+2010|E|Le Burj Khalifa est inauguré|La tour de Dubaï dépasse 800 mètres.
+1912|Q|Les scouts deviennent officiels|Leur association est reconnue dans tout l'Empire britannique.
+?1960|A|Albert Camus meurt sur la route|On retrouve dans la voiture le manuscrit du Premier Homme.
+> 1829|C|D|Il publie son alphabet|Six points en relief suffisent à tout écrire, même la musique. Il a 20 ans.
+> 1854|S|D|La France adopte le braille|La méthode devient officielle, deux ans après sa mort.
+> 1952|S|D|Braille entre au Panthéon|Aujourd'hui, ses points sont sur tes boîtes de médicaments.
+# 01-05
+?1914|Q|Ford double les salaires|Cinq dollars par jour, pour des ouvriers qui puissent acheter ses voitures.
+1757|S|Louis XV est poignardé|Damiens blesse le roi à Versailles. Il le paiera d'un supplice terrible.
+?1875|A|L'Opéra Garnier ouvre|Quinze ans de travaux, et un escalier de marbre fait pour se montrer.
+?1933|C|Le Golden Gate sort de terre|La construction du pont de San Francisco commence. Elle durera quatre ans.
+1066|S|Édouard meurt sans héritier|Trois hommes veulent sa couronne d'Angleterre. Guillaume est l'un d'eux.
+> 1926|Q|D|Ford invente le week-end|Ses usines ferment aussi le samedi. Des gens reposés consomment plus.
+> 1936|S|Y|La France part en vacances|Deux semaines de congés payés et la semaine de 40 heures.
+> 1982|S|D|La cinquième semaine arrive|Les congés s'allongent et la semaine passe à 39 heures.
+# 01-06
+1907|S|Montessori ouvre sa première école|Dans un quartier pauvre de Rome, les enfants choisissent leurs activités.
+?1912|C|Wegener fait bouger les continents|Il affirme qu'ils étaient collés. On se moque de lui pendant cinquante ans.
+1540|S|Henri VIII épouse Anne de Clèves|Il l'avait choisie sur un portrait. Le mariage tient six mois.
+?1838|Q|Le télégraphe de Morse fonctionne|La démonstration a lieu dans le New Jersey, sur trois kilomètres de fil.
+?1832|A|Gustave Doré vient au monde|Il illustrera La Fontaine, Perrault, Dante et la Bible.
+> 1909|A|D|Elle publie sa méthode|Le livre est traduit dans une vingtaine de langues.
+> 1929|S|D|Une association protège la méthode|Des écoles ouvrent en Europe, en Amérique et en Inde.
+> 1998|C|Y|Google est fondé|Ses deux créateurs, anciens élèves Montessori, ont salué cette éducation.
+# 01-07
+1610|E|Galilée voit les lunes de Jupiter|De petits astres tournent autour d'une autre planète que la Terre.
+1904|Q|Un premier signal de détresse|La compagnie Marconi adopte le CQD. Le SOS le remplacera.
+1939|C|Le francium est identifié|Marguerite Perey, ancienne assistante de Marie Curie, trouve l'élément 87.
+1797|S|L'Italie a son drapeau|Le vert, blanc, rouge est adopté dans une république créée par Bonaparte.
+?1899|A|Francis Poulenc vient au monde|Il composera Dialogues des carmélites, et des chansons pleines d'humour.
+> 1633|S|D|Galilée est condamné|L'Église lui interdit de dire que la Terre tourne autour du Soleil.
+> 1676|C|D|La lumière a une vitesse|Le retard d'une de ces lunes permet à Rømer de le prouver.
+> 1979|E|D|Io crache du feu|La sonde Voyager 1 découvre des volcans actifs sur cette lune.
+# 01-08
+1935|A|Elvis Presley vient au monde|Son frère jumeau ne survit pas. Elvis grandit seul, dans le Mississippi.
+1642|C|Galilée s'éteint|Aveugle, il vivait assigné à résidence près de Florence.
+1912|S|L'ANC est fondé|Le parti de Nelson Mandela naît en Afrique du Sud.
+1941|Q|Baden-Powell s'éteint|Le fondateur du scoutisme meurt au Kenya.
+?1942|E|Stephen Hawking vient au monde|C'est 300 ans jour pour jour après la mort de Galilée.
+> 1954|A|D|Il enregistre That's All Right|À Memphis, un camionneur de 19 ans mélange blues et country.
+> 1956|Q|D|Soixante millions de téléspectateurs|Il chante au Ed Sullivan Show. Ses déhanchés font scandale.
+> 1964|A|Y|Les Beatles passent au même endroit|John Lennon dira qu'avant Elvis, il n'y avait rien.
+# 01-09
+2007|Q|Steve Jobs montre l'iPhone|Un iPod, un téléphone et internet dans un seul appareil.
+1431|S|Le procès de Jeanne d'Arc s'ouvre|À Rouen, elle répond seule à des dizaines de juges. Elle a environ 19 ans.
+1908|A|Simone de Beauvoir vient au monde|Elle écrira Le Deuxième Sexe.
+1968|E|Surveyor 7 se pose sur la Lune|La sonde américaine prépare l'arrivée des astronautes.
+1960|C|Le barrage d'Assouan commence|L'Égypte veut dompter le Nil. Des temples entiers devront être déplacés.
+> 2008|C|D|L'App Store ouvre|Cinq cents applis au départ. N'importe quel développeur peut vendre la sienne.
+> 2010|A|D|Instagram est lancé|Une appli faite pour l'appareil photo du téléphone.
+> 2018|S|Y|La France l'interdit à l'école|Le téléphone est banni des écoles et des collèges.
+# 01-10
+1863|Q|Le métro de Londres ouvre|Les trains roulent à la vapeur, sous terre. On tousse beaucoup.
+?1929|A|Tintin part pour son premier voyage|Le reporter d'Hergé apparaît dans un supplément pour enfants, à Bruxelles.
+1776|S|Un petit livre secoue l'Amérique|Le Sens commun de Thomas Paine réclame l'indépendance.
+1901|E|Le pétrole jaillit au Texas|À Spindletop, le geyser noir coule neuf jours avant d'être maîtrisé.
+1778|C|Carl von Linné s'éteint|Il a donné deux noms latins à chaque espèce, dont Homo sapiens.
+> 1890|C|D|Le métro devient électrique|Plus de fumée : on peut creuser beaucoup plus profond.
+> 1900|S|Y|Paris a le sien|La ligne 1 ouvre pendant l'Exposition universelle.
+> 1933|A|D|Beck redessine le plan|Il oublie les distances et ne garde que des lignes droites. Tous les métros l'imitent.
+# 01-11
+1922|C|L'insuline soigne un garçon|À Toronto, Leonard Thompson, 14 ans, est le premier diabétique traité.
+1935|E|Amelia Earhart traverse seule|Elle vole d'Hawaï à la Californie, une première en solitaire.
+1697|A|Le Petit Chaperon rouge paraît|Chez Perrault, le loup la mange, et l'histoire s'arrête là.
+1964|Q|Le Whisky a Go Go ouvre|La boîte de Los Angeles lance les Doors.
+1898|S|Esterhazy est acquitté|C'est pourtant lui le traître de l'affaire Dreyfus. Zola va répondre.
+> 1923|S|D|Le brevet est cédé pour 1 dollar|Banting refuse de s'enrichir. Il reçoit le prix Nobel la même année.
+> 1978|C|D|Des bactéries la fabriquent|On leur ajoute un gène humain. Avant, il fallait des pancréas de porcs et de bœufs.
+> 1982|Q|D|Elle arrive en pharmacie|C'est le premier médicament issu du génie génétique.
+# 01-12
+1628|A|Charles Perrault vient au monde|Haut fonctionnaire de Louis XIV, il écrira ses contes à la retraite.
+1913|Q|Paris dit adieu aux omnibus|Les derniers véhicules tirés par des chevaux laissent la place aux autobus.
+1926|C|Un sérum contre le tétanos|L'Institut Pasteur annonce sa découverte.
+1907|E|Sergueï Korolev vient au monde|Il enverra Spoutnik et Gagarine dans l'espace. Son nom restera secret.
+1998|S|L'Europe interdit le clonage humain|Dix-neuf pays signent le premier texte international sur le sujet.
+> 1697|A|D|Il publie ses contes|Cendrillon, Barbe bleue et Le Chat botté sont dans le même recueil.
+> 1812|A|Y|Les Grimm racontent autrement|Leur Cendrillon finit mal pour les sœurs : des oiseaux leur crèvent les yeux.
+> 1950|Q|D|Disney choisit Perrault|La citrouille et la pantoufle de verre viennent de lui.
+# 01-13
+1898|S|Zola écrit J'accuse|Sa lettre ouverte au président défend le capitaine Dreyfus.
+1930|Q|Mickey passe en bande dessinée|La souris paraît chaque jour dans les journaux américains.
+1910|A|L'opéra sort de la salle|Une radio diffuse en direct le Metropolitan Opera de New York.
+2000|C|Deux mains sont greffées|À Lyon, une équipe réussit la première double greffe au monde.
+1908|E|Henri Farman boucle la boucle|Il vole un kilomètre en circuit fermé, près de Paris.
+> 1899|S|D|Dreyfus est rejugé|À nouveau condamné, puis gracié dix jours plus tard.
+> 1905|S|Y|L'Église et l'État se séparent|L'affaire a soudé les républicains. Ils votent la loi.
+> 1906|S|D|Dreyfus est innocenté|Il réintègre l'armée, douze ans après son arrestation.
+# 01-14
+?1875|S|Albert Schweitzer vient au monde|Pasteur et musicien reconnu, il deviendra médecin à près de 40 ans.
+?2005|E|Huygens se pose sur Titan|La sonde européenne atterrit sur une lune de Saturne.
+?1900|A|Tosca est créé à Rome|L'opéra de Puccini est joué sous la menace d'un attentat.
+1954|Q|Marilyn épouse Joe DiMaggio|L'actrice et le champion de baseball divorcent neuf mois plus tard.
+1972|S|Une femme monte sur le trône danois|Margrethe II est la première reine du pays depuis 1412.
+> 1913|C|D|Il ouvre un hôpital au Gabon|À Lambaréné, il soigne d'abord dans un ancien poulailler.
+> 1952|S|D|Il reçoit le Nobel de la paix|L'argent sert à construire un village pour les lépreux.
+> 1971|S|Y|Médecins sans frontières est créé|Soigner partout, sans attendre d'autorisation : l'idée a grandi.
+# 01-15
+2001|Q|Wikipédia est mise en ligne|Une encyclopédie que tout le monde peut corriger. Presque personne n'y croit.
+1929|S|Martin Luther King vient au monde|Il naît à Atlanta, fils et petit-fils de pasteurs.
+2009|E|Un avion se pose sur l'Hudson|Des oiseaux ont coupé ses moteurs. Les 155 personnes à bord survivent.
+?1759|A|Le British Museum ouvre|L'entrée est gratuite, et elle l'est toujours.
+?1622|A|Molière est baptisé à Paris|On ignore sa date de naissance exacte. Il s'appelle Jean-Baptiste Poquelin.
+> 2012|S|Y|Britannica arrête le papier|Après 244 ans, la célèbre encyclopédie ne paraît plus qu'en ligne.
+> 2015|A|D|Wikipédia reçoit le prix Érasme|Il récompense un apport à la culture européenne.
+> 2022|C|Y|Une IA s'en est nourrie|ChatGPT a appris en partie grâce aux articles écrits par des bénévoles.
+# 01-16
+1920|S|L'Amérique interdit l'alcool|La Prohibition entre en vigueur. Les bars clandestins ouvrent aussitôt.
+1853|Q|André Michelin vient au monde|Avec son frère Édouard, il fera rouler les voitures sur des pneus.
+1969|E|Deux Soyouz s'accrochent|Des cosmonautes passent d'un vaisseau à l'autre, une première.
+1964|A|Les Beatles jouent à l'Olympia|Le public parisien reste poli. Trois semaines plus tard, l'Amérique s'enflamme.
+1970|C|Le Canada choisit le mètre|Le pays annonce qu'il abandonne les miles et les livres.
+> 1925|Q|D|Al Capone prend la tête du gang|À Chicago, le trafic d'alcool rapporte des millions.
+> 1933|S|D|L'alcool redevient légal|En pleine crise, l'État a besoin de ses taxes.
+> 1948|E|Y|La NASCAR est créée|Des trafiquants avaient gonflé leurs moteurs pour semer la police. Certains deviennent pilotes.
+# 01-17
+?1706|C|Benjamin Franklin vient au monde|Quinzième enfant d'un fabricant de savon, il quitte l'école à 10 ans.
+1912|E|Scott atteint le pôle Sud|Le drapeau d'Amundsen y flotte déjà. Son équipe ne reviendra pas.
+1995|S|La terre tremble à Kobe|Le séisme fait plus de 6 000 morts au Japon.
+?1904|A|La Cerisaie se joue à Moscou|C'est la dernière pièce de Tchekhov. Il meurt six mois plus tard.
+?1942|Q|Mohamed Ali vient au monde|Il s'appelle encore Cassius Clay. Un vol de vélo l'amènera à la boxe.
+> 1752|C|D|Il attrape la foudre|Avec un cerf-volant, il montre que l'éclair est électrique. Le paratonnerre suivra.
+> 1776|E|D|Il débarque en France|Célèbre pour ses expériences, il vient chercher de l'aide pour l'Amérique.
+> 1783|S|D|L'Angleterre signe la paix|Franklin négocie à Paris le traité qui reconnaît les États-Unis.
+# 01-18
+1778|E|Cook arrive à Hawaï|Le capitaine britannique est le premier Européen connu à y accoster.
+?1911|C|Un avion se pose sur un navire|Eugene Ely atterrit sur un croiseur, freiné par des cordes et des sacs de sable.
+?1871|S|L'Empire allemand naît à Versailles|Il est proclamé dans la galerie des Glaces, pour humilier la France.
+?1882|A|Le père de Winnie vient au monde|A. A. Milne écrira les aventures de l'ourson pour son fils Christopher Robin.
+?1689|S|Montesquieu vient au monde|Il défendra la séparation des pouvoirs.
+> 1893|S|Y|La reine d'Hawaï est renversée|De riches planteurs, soutenus par des soldats américains, prennent le pouvoir.
+> 1907|Q|Y|Le surf débarque en Californie|George Freeth montre à la foule ce sport pratiqué depuis des siècles à Hawaï.
+> 1959|S|D|Hawaï devient le 50e État|La dernière étoile est ajoutée au drapeau américain.
+# 01-19
+1983|C|Apple lance le Lisa|Une souris, des fenêtres, des icônes. Et un prix de presque 10 000 dollars.
+1955|Q|Le Scrabble arrive en France|Les premières boîtes en français sont livrées.
+1839|A|Paul Cézanne vient au monde|Picasso dira qu'il était « notre père à tous ».
+1919|E|Il atterrit sur un grand magasin|Jules Védrines se pose sur le toit des Galeries Lafayette, à Paris.
+1736|C|James Watt vient au monde|Il rendra la machine à vapeur bien plus efficace. Le watt porte son nom.
+> 1984|Q|D|Le Macintosh réussit|Il reprend les idées du Lisa, quatre fois moins cher.
+> 1985|C|Y|Microsoft sort Windows|La première version se vend mal. Apple l'attaquera en justice.
+> 1995|Q|D|Le menu Démarrer apparaît|Windows 95 met la souris et les fenêtres sur presque tous les bureaux.
+# 01-20
+?1265|S|Des bourgeois entrent au parlement|Simon de Montfort invite des représentants des villes anglaises.
+?1892|Q|Le basket se joue en match|Un professeur a cloué des paniers à pêches au mur du gymnase.
+?1920|A|Federico Fellini vient au monde|Il tournera La Dolce Vita et Huit et demi.
+?1775|C|André-Marie Ampère vient au monde|Il posera les lois de l'électromagnétisme. L'ampère porte son nom.
+2009|S|Barack Obama devient président|Il est le premier Noir à diriger les États-Unis.
+> 1689|S|Y|Le roi doit obéir au parlement|La Déclaration des droits limite le pouvoir royal en Angleterre.
+> 1789|S|Y|Les députés français s'imposent|Ils se proclament Assemblée nationale, trois jours avant le Jeu de paume.
+> 1944|S|D|Les Françaises obtiennent le vote|Elles voteront pour la première fois au printemps suivant.
+# 01-21
+?1976|E|Le Concorde prend des passagers|Le Paris–Rio se fait deux fois plus vite que le son.
+1793|S|Louis XVI est guillotiné|Le roi meurt place de la Révolution, l'actuelle place de la Concorde.
+?1954|C|Le Nautilus est mis à l'eau|Le premier sous-marin nucléaire peut plonger pendant des semaines.
+?1950|A|George Orwell s'éteint|Il meurt sept mois après la sortie de 1984.
+?1924|S|Lénine s'éteint|Son corps est embaumé. Staline va éliminer ses rivaux un par un.
+> 1977|Q|D|New York accepte le Concorde|Les riverains refusaient son bruit. Il relie Paris en trois heures et demie.
+> 2000|S|D|Un Concorde s'écrase à Gonesse|Une pièce tombée sur la piste a éclaté un pneu. L'accident fait 113 morts.
+> 2003|E|D|Il se pose pour la dernière fois|Trop cher, trop gourmand. Aucun avion de ligne supersonique ne l'a remplacé.
+# 01-22
+?1963|S|La France et l'Allemagne s'allient|De Gaulle et Adenauer signent le traité de l'Élysée, 18 ans après la guerre.
+1901|S|La reine Victoria s'éteint|Elle a régné plus de 63 ans et donné son nom à une époque.
+?1788|A|Lord Byron vient au monde|Le poète sera aussi le père d'Ada Lovelace, pionnière de l'informatique.
+1968|E|Apollo 5 décolle|Le module lunaire est essayé dans l'espace, sans équipage.
+?1984|Q|Une pub fait l'événement|Apple annonce le Macintosh pendant le Super Bowl, devant 80 millions de personnes.
+> 1984|S|D|Ils se tiennent par la main|Mitterrand et Kohl se recueillent à Verdun. L'image fait le tour du monde.
+> 1992|A|D|Arte commence à émettre|La chaîne franco-allemande a son siège à Strasbourg.
+> 2006|Q|D|Un même manuel d'histoire|Des lycéens français et allemands étudient dans un livre commun.
+# 01-23
+1960|E|Deux hommes touchent le fond|Le Trieste descend à près de 11 000 mètres, dans la fosse des Mariannes.
+?1849|C|Elizabeth Blackwell est médecin|C'est la première femme diplômée en médecine aux États-Unis.
+?1957|Q|Le frisbee entre en usine|Le fabricant Wham-O produit ses premiers disques volants.
+?1832|A|Édouard Manet vient au monde|Son Déjeuner sur l'herbe fera scandale.
+?1556|S|Le séisme le plus meurtrier|Dans le Shaanxi, en Chine, on estime qu'il a fait 830 000 morts.
+> 1977|C|Y|La vie se passe de soleil|Au fond du Pacifique, on découvre des animaux autour de sources brûlantes.
+> 2012|A|D|James Cameron descend seul|Le réalisateur de Titanic est le premier à y aller en solo.
+> 2019|S|D|On y trouve du plastique|Un explorateur repère des déchets au point le plus profond de la planète.
+# 01-24
+?1848|E|De l'or brille en Californie|James Marshall trouve des pépites en construisant une scierie.
+?1984|C|Le Macintosh est en vente|Il dit bonjour tout seul, avec une voix de synthèse.
+1965|S|Winston Churchill s'éteint|Il meurt 70 ans jour pour jour après son père.
+1986|E|Voyager 2 survole Uranus|Aucune autre sonde n'y est retournée.
+?1776|A|E. T. A. Hoffmann vient au monde|Son conte inspirera le ballet Casse-Noisette.
+> 1849|S|D|La ruée commence|Des dizaines de milliers de chercheurs d'or arrivent du monde entier.
+> 1850|S|D|La Californie devient un État|Deux ans plus tôt, elle appartenait encore au Mexique.
+> 1873|Q|Y|Le jean est breveté|Levi Strauss et un tailleur renforcent les pantalons avec des rivets. Tu en portes sûrement un.
+# 01-25
+?1924|Q|Les Jeux d'hiver débutent|À Chamonix, seize pays participent à une « semaine des sports d'hiver ».
+1919|S|La Société des Nations est lancée|Elle devait empêcher une autre guerre mondiale.
+?1882|A|Virginia Woolf vient au monde|Elle écrira Mrs Dalloway et Une chambre à soi.
+?1915|C|On téléphone d'un océan à l'autre|Graham Bell appelle San Francisco depuis New York.
+?1858|Q|La marche nuptiale est lancée|La fille de Victoria se marie sur la musique de Mendelssohn. Tout le monde l'imite.
+> 1968|S|D|Grenoble accueille les Jeux|Jean-Claude Killy gagne trois médailles d'or.
+> 1992|A|D|Albertville surprend|La cérémonie de Philippe Decouflé ressemble à un rêve.
+> 2030|E|D|Les Alpes remettent ça|Les Jeux d'hiver doivent revenir en France.
+# 01-26
+?1926|C|Baird montre la télévision|À Londres, des savants voient apparaître un visage sur un écran minuscule.
+1788|E|Une flotte arrive à Sydney|Les Britanniques débarquent des prisonniers en Australie.
+1950|S|L'Inde devient une république|Sa constitution est l'une des plus longues du monde.
+?1905|Q|Un diamant de 600 grammes|Le Cullinan est trouvé en Afrique du Sud. Il orne aujourd'hui la couronne britannique.
+?1911|A|Le Chevalier à la rose triomphe|L'opéra de Strauss a tant de succès qu'on affrète des trains vers Dresde.
+> 1935|S|D|La France a sa télévision|Les premières émissions officielles partent de Paris, pour quelques dizaines d'écrans.
+> 1953|S|D|Un couronnement en direct|Des familles achètent un poste pour voir Élisabeth II.
+> 1967|A|D|La France voit en couleur|La deuxième chaîne se lance la première.
+# 01-27
+?1756|A|Mozart vient au monde|Il composera ses premières pièces à 5 ans.
+1945|S|Auschwitz est libéré|L'armée soviétique découvre le camp et ses survivants.
+?1888|E|National Geographic est fondé|Trente-trois savants et explorateurs veulent faire connaître le monde.
+?1880|C|L'ampoule d'Edison est brevetée|Le document décrit un filament de carbone dans une boule de verre vide.
+?1832|A|Lewis Carroll vient au monde|Le futur auteur d'Alice enseignera les mathématiques à Oxford.
+> 1791|A|D|Il meurt en écrivant son Requiem|Il a 35 ans. Un élève termine la partition.
+> 1862|C|D|Köchel classe ses œuvres|D'où le « K. » suivi d'un numéro. Il en compte 626.
+> 1984|Q|D|Amadeus sort au cinéma|Huit Oscars, et une légende tenace : Salieri n'a pas tué Mozart.
+# 01-28
+?1958|Q|La brique LEGO est brevetée|Celles de cette année-là s'emboîtent toujours avec celles d'aujourd'hui.
+?1813|A|Orgueil et Préjugés paraît|Jane Austen l'appelait son « enfant chéri ».
+?1887|C|La tour Eiffel sort de terre|Les travaux commencent. Ils dureront à peine plus de deux ans.
+1986|E|Challenger explose au décollage|Les sept astronautes meurent, dont l'institutrice Christa McAuliffe.
+?1871|S|Paris capitule|Après quatre mois de siège, on y mangeait des rats et l'éléphant du zoo.
+> 1978|A|D|Les figurines arrivent|Elles sourient toutes. Il faudra attendre 1989 pour en voir une grimacer.
+> 1998|C|D|La brique se programme|Avec Mindstorms, des enfants construisent leurs premiers robots.
+> 2014|A|D|Les briques font un film|La Grande Aventure Lego est un énorme succès.
+# 01-29
+?1886|C|Benz dépose son brevet|Trois roues et un moteur à essence : c'est l'acte de naissance de l'automobile.
+?1845|A|Le Corbeau paraît|Le poème d'Edgar Poe le rend célèbre. Il lui rapporte quelques dollars.
+1996|A|La Fenice brûle à Venise|Des électriciens en retard avaient mis le feu. L'opéra sera reconstruit à l'identique.
+?1853|S|Napoléon III se marie|Il épouse Eugénie de Montijo, qui lancera la mode des crinolines.
+?1860|A|Anton Tchekhov vient au monde|Médecin le jour, il écrira des centaines de nouvelles.
+> 1888|E|D|Bertha Benz prend la route|Elle conduit 106 km sans prévenir son mari. Elle fait le plein dans une pharmacie.
+> 1908|Q|Y|La Ford T sort|Construite en série, la voiture devient abordable.
+> 1973|S|Y|Des dimanches sans voiture|Le choc pétrolier vide les routes. On fait du vélo sur l'autoroute.
+# 01-30
+?1969|A|Les Beatles jouent sur un toit|La police met fin à leur dernier concert, au bout de 42 minutes.
+1948|S|Gandhi est assassiné|Un extrémiste hindou lui tire dessus à Delhi.
+1649|S|Le roi d'Angleterre est décapité|Charles Ier avait mis deux chemises, pour ne pas trembler de froid.
+?1847|Q|San Francisco change de nom|Le village s'appelait Yerba Buena, « la bonne herbe ».
+?1790|E|Un canot est fait pour sauver|Le premier bateau de sauvetage est essayé sur une rivière anglaise.
+> 1970|S|D|Le groupe se sépare|Les chansons jouées sur le toit sortent sur leur dernier album, Let It Be.
+> 1995|A|Y|Ils rejouent à quatre|Les trois survivants complètent une vieille cassette de John Lennon.
+> 2021|C|D|On revoit le concert en entier|Peter Jackson restaure les images, avec une IA qui sépare les voix et les instruments.
+# 01-31
+?1958|E|Explorer 1 répond à Spoutnik|Les États-Unis placent leur premier satellite en orbite.
+1990|Q|McDonald's ouvre à Moscou|Des milliers de personnes font la queue pendant des heures.
+?1797|A|Franz Schubert vient au monde|Il écrira plus de 600 chansons et mourra à 31 ans.
+?1865|S|Le Congrès vote la fin de l'esclavage|Lincoln obtient les voix du 13e amendement. La salle explose de joie.
+?1961|C|Ham part dans l'espace|Le chimpanzé revient vivant, et reçoit une pomme.
+> 1958|S|D|La NASA est créée|Six mois plus tard, une agence civile prend la course en main.
+> 1962|A|Y|La télé traverse l'Atlantique|Le satellite Telstar transmet des images en direct jusqu'en Bretagne.
+> 1978|Q|Y|Le premier satellite GPS décolle|Conçu pour l'armée, il te guide aujourd'hui en voiture.

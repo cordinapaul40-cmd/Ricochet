@@ -2,7 +2,7 @@ name: Construire Ricochet
 
 on:
   push:
-    branches: [main, appli]
+    branches: [main, appli, widgets]
   workflow_dispatch:
 
 permissions:

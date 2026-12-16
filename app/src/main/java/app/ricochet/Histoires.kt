@@ -61,13 +61,22 @@ object Histoires {
         return Jour(cle, o.getString("source"), h, listOf(h[0]) + liste(o.getJSONArray("ricochet"), cle, "r"), rejoue)
     }
 
-    /** Le jour demandé, ou un jour déjà écrit si la date n'a pas encore de contenu. */
+    private val debut: LocalDate = LocalDate.of(2026, 12, 16)
+
+    /** Les jours déjà parus, du plus récent au plus ancien. Un jour à venir n'y est jamais. */
+    fun parus(c: Context, date: LocalDate = LocalDate.now(), max: Int = 366): List<String> =
+        generateSequence(date) { it.minusDays(1) }.take(max).takeWhile { !it.isBefore(debut) }
+            .map { it.format(formatCle) }.filter { tout(c).has(it) }.distinct().toList()
+
+    /** Le jour demandé ou, s'il n'a pas encore de contenu, un jour déjà paru. */
     fun du(c: Context, date: LocalDate = LocalDate.now()): Jour {
         val cle = date.format(formatCle)
         if (tout(c).has(cle)) return lire(c, cle, false)
-        val cles = tout(c).keys().asSequence().toList().sorted()
+        val cles = parus(c, date).ifEmpty { listOf(debut.format(formatCle)) }
         return lire(c, cles[Math.floorMod(date.toEpochDay(), cles.size.toLong()).toInt()], true)
     }
+
+    fun jour(c: Context, cle: String) = lire(c, cle, false)
 
     fun parId(c: Context, id: String): Histoire? {
         val (cle, i) = id.split("/").takeIf { it.size == 2 } ?: return null
@@ -100,4 +109,9 @@ object Memoire {
         val d = decalage(c) + 1
         p(c).edit().putLong("decalageJour", LocalDate.now().toEpochDay()).putInt("decalage", d).apply()
     }
+
+    /** Dernière réponse donnée au widget « Question » : « identifiant:année choisie ». */
+    fun reponse(c: Context, id: String): Int? =
+        p(c).getString("reponse", "").orEmpty().split(":").takeIf { it.size == 2 && it[0] == id }?.get(1)?.toIntOrNull()
+    fun repondre(c: Context, id: String, an: Int) = p(c).edit().putString("reponse", "$id:$an").apply()
 }

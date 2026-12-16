@@ -2,6 +2,11 @@
 <resources>
     <color name="fond_icone">#FFE6CE</color>
     <string name="fond_description">L’anecdote du moment, en onde, sur ton écran</string>
+    <string name="widget_ronde">L’année du moment, dans une cible ronde</string>
+    <string name="widget_quart">L’année et le titre</string>
+    <string name="widget_large">L’histoire du moment en entier</string>
+    <string name="widget_enigme">Une date à retrouver, sans ouvrir l’appli</string>
+    <string name="widget_collection">Tes dernières histoires gardées</string>
     <style name="Theme.Ricochet" parent="android:Theme.Material.Light.NoActionBar">
         <item name="android:windowBackground">@color/fond_icone</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
