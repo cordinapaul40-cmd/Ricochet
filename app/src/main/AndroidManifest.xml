@@ -29,6 +29,36 @@
                 <action android:name="android.intent.action.TIMEZONE_CHANGED" />
             </intent-filter>
         </receiver>
+        <receiver android:name=".WidgetRonde" android:exported="false" android:label="Onde ronde">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_ronde" />
+        </receiver>
+        <receiver android:name=".WidgetQuart" android:exported="false" android:label="Coin d’onde">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_quart" />
+        </receiver>
+        <receiver android:name=".WidgetLarge" android:exported="false" android:label="Histoire">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_large" />
+        </receiver>
+        <receiver android:name=".WidgetEnigme" android:exported="false" android:label="Question">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_enigme" />
+        </receiver>
+        <receiver android:name=".WidgetCollection" android:exported="false" android:label="Mes ondes">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_collection" />
+        </receiver>
         <service
             android:name=".FondVivant"
             android:exported="true"

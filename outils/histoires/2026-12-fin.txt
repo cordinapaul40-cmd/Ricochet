@@ -1,0 +1,72 @@
+# 12-24
+1818|A|Douce nuit résonne en Autriche|Le chant est joué pour la première fois dans une petite église, à la guitare.
+1968|E|La Terre se lève sur la Lune|L'équipage d'Apollo 8 photographie notre planète au-dessus de l'horizon lunaire.
+1818|C|James Joule vient au monde|Le physicien a donné son nom à l'unité d'énergie, celle qu'on lit sur les étiquettes.
+1837|S|Sissi vient au monde|Élisabeth de Wittelsbach deviendra impératrice d'Autriche à 16 ans.
+1919|A|Pierre Soulages vient au monde|Il peindra toute sa vie la lumière avec une seule couleur, le noir.
+> 1859|A|D|Le chant passe en anglais|Traduit à New York, il devient « Silent Night ».
+> 1914|S|Y|Des ennemis le chantent ensemble|Dans les tranchées, des soldats cessent le feu pour fêter Noël. Ce chant connu de tous les rapproche.
+> 1935|Q|D|Bing Crosby l'enregistre|Le disque compte parmi les plus vendus de l'histoire. Tu l'entends chaque décembre.
+# 12-25
+1758|C|La comète revient à l'heure dite|Edmond Halley avait prédit son retour. Il est mort avant de la voir.
+800|S|Charlemagne devient empereur|Le pape le couronne à Rome, plus de trois siècles après la chute de l'Empire.
+2021|E|Le télescope James-Webb s'envole|Une fusée Ariane 5 l'emporte depuis la Guyane, plié comme un origami.
+1878|Q|Louis Chevrolet vient au monde|Ce mécanicien suisse laissera son nom à une marque américaine.
+1899|A|Humphrey Bogart vient au monde|Casablanca fera de lui une légende du cinéma.
+> 1910|S|D|La comète fait peur|La Terre doit traverser sa queue. Des charlatans vendent des pilules contre ses gaz.
+> 1986|E|D|Une sonde la frôle|La sonde européenne Giotto photographie son noyau : un bloc sombre de 15 km.
+> 2061|Q|D|Ton prochain rendez-vous|Elle repassera cette année-là. Note la date.
+# 12-26
+?1791|C|Charles Babbage vient au monde|Ce mathématicien anglais imaginera l'ancêtre de l'ordinateur, tout en engrenages.
+1991|S|L'URSS cesse d'exister|Le lendemain de la démission de Gorbatchev, le pays est officiellement dissous.
+?1982|Q|Un ordinateur en couverture|Le magazine Time remplace son homme de l'année par une machine.
+?1606|A|Le Roi Lear joue devant le roi|La troupe de Shakespeare présente la pièce à la cour d'Angleterre.
+?1898|C|Le radium est annoncé|Marie et Pierre Curie présentent leur découverte à l'Académie des sciences.
+> 1837|C|D|Babbage dessine sa grande machine|Elle aurait une mémoire et des programmes. Elle ne sera jamais terminée.
+> 1843|A|D|Ada Lovelace écrit un programme|Elle décrit comment la machine pourrait calculer une suite de nombres.
+> 1936|C|Y|Turing imagine une machine universelle|Une seule machine peut tout calculer, si on lui donne les bonnes instructions.
+# 12-27
+1831|E|Darwin embarque sur le Beagle|Il a 22 ans et le mal de mer. Le voyage va durer presque cinq ans.
+1945|Q|La Coccinelle sort enfin|La voiture populaire de Volkswagen arrive avec sept ans de retard, à cause de la guerre.
+1822|C|Louis Pasteur vient au monde|Il montrera que les microbes ne naissent pas de rien.
+1901|A|Marlene Dietrich vient au monde|L'Ange bleu fera d'elle une star, d'Allemagne à Hollywood.
+1923|S|Gustave Eiffel s'éteint|Il meurt à 91 ans. Sa tour, prévue pour vingt ans, est toujours debout.
+> 1835|E|D|Il arrive aux Galápagos|D'une île à l'autre, les oiseaux se ressemblent sans être pareils.
+> 1859|C|D|Il publie L'Origine des espèces|Les êtres vivants changent avec le temps, par sélection naturelle.
+> 1925|S|D|Un professeur est jugé pour ça|Dans le Tennessee, John Scopes est condamné pour avoir enseigné l'évolution.
+# 12-28
+1895|A|Le cinéma ouvre ses portes|Les frères Lumière font payer une séance au Grand Café, à Paris.
+1612|E|Galilée voit Neptune sans le savoir|Il note un point lumineux et le prend sans doute pour une étoile.
+?1869|Q|Le chewing-gum est breveté|Un dentiste de l'Ohio dépose la recette d'une gomme à mâcher.
+?1922|A|Stan Lee vient au monde|Il imaginera Spider-Man, Hulk et les X-Men avec ses dessinateurs.
+?1885|S|Le Congrès indien se réunit|Ce parti mènera l'Inde à l'indépendance, avec Gandhi puis Nehru.
+> 1902|A|D|Méliès envoie des hommes sur la Lune|Il a vu les films Lumière et invente les trucages.
+> 1927|A|D|Le cinéma se met à parler|Le Chanteur de jazz fait entendre des voix. Le muet disparaît en quelques années.
+> 2007|Q|Y|Le film arrive par internet|Netflix lance la vidéo à la demande. La salle de cinéma tient dans ta main.
+# 12-29
+1800|C|Charles Goodyear vient au monde|Il ruinera sa famille à force de chercher comment stabiliser le caoutchouc.
+1962|Q|Renault offre une quatrième semaine|Les ouvriers obtiennent une semaine de vacances de plus. Le pays suivra.
+1987|E|Il rentre après 326 jours|Le cosmonaute Youri Romanenko revient sur Terre avec un record.
+1876|A|Pablo Casals vient au monde|Il rendra célèbres les suites pour violoncelle de Bach.
+1170|S|Becket est tué dans sa cathédrale|Quatre chevaliers du roi d'Angleterre assassinent l'archevêque de Canterbury.
+> 1839|C|D|Il découvre la vulcanisation|Du caoutchouc et du soufre chauffés : la matière devient solide et souple.
+> 1888|Q|D|Dunlop gonfle un pneu|Il veut rendre le tricycle de son fils plus confortable.
+> 1900|E|Y|Michelin publie un guide|Pour vendre des pneus, il faut donner envie de rouler. Les étoiles viendront plus tard.
+# 12-30
+1924|E|Hubble agrandit l'Univers|Il annonce qu'il existe d'autres galaxies que la nôtre.
+1911|Q|Le chèque barré naît en France|Deux traits en travers, et seul le bon compte peut l'encaisser.
+1968|A|Sinatra enregistre My Way|La chanson est l'adaptation de « Comme d'habitude », de Claude François.
+1922|S|L'URSS est fondée|La Russie et trois républiques voisines s'unissent.
+1930|C|Tu Youyou vient au monde|Elle tirera d'une plante chinoise un remède contre le paludisme, et un prix Nobel.
+> 1929|C|D|Les galaxies s'éloignent|Hubble montre que les plus lointaines fuient le plus vite. L'Univers grandit.
+> 1965|C|D|On capte l'écho du Big Bang|Deux radioastronomes entendent un bruit de fond venu de partout dans le ciel.
+> 1990|E|Y|Un télescope prend son nom|Placé en orbite, Hubble enverra les plus belles images de l'espace.
+# 12-31
+1879|C|Edison allume ses ampoules|Le public découvre la lumière électrique dans son laboratoire de Menlo Park.
+1922|Q|Le permis de conduire est créé|La France remplace l'ancien certificat de capacité.
+1869|A|Henri Matisse vient au monde|Il commencera à peindre à 20 ans, cloué au lit par une maladie.
+1999|S|Panama récupère son canal|Les États-Unis rendent la voie d'eau qu'ils contrôlaient depuis 1914.
+1968|E|Le Tupolev Tu-144 décolle|L'avion soviétique vole deux mois avant le Concorde.
+> 1882|Q|D|Un quartier de New York s'éclaire|Edison met en service une centrale pour vendre du courant à des clients.
+> 1924|S|Y|Les fabricants s'entendent en secret|Le cartel Phœbus limite la durée de vie des ampoules à 1000 heures.
+> 2014|C|Y|La LED bleue reçoit le Nobel|Elle permet la lumière blanche qui consomme peu. C'est celle de ton plafond.

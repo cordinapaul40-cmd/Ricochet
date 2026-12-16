@@ -5,7 +5,9 @@ import android.animation.ArgbEvaluator
 import android.animation.ValueAnimator
 import android.annotation.SuppressLint
 import android.app.Activity
+import android.app.AlertDialog
 import android.app.WallpaperManager
+import android.appwidget.AppWidgetManager
 import android.content.ActivityNotFoundException
 import android.content.ComponentName
 import android.content.Intent
@@ -84,7 +86,7 @@ class MainActivity : Activity() {
         val i = b.windowInsets.getInsetsIgnoringVisibility(WindowInsets.Type.systemBars() or WindowInsets.Type.displayCutout())
         haut = i.top; bas = i.bottom; u = b.bounds.width() / 390f
         construire(b.bounds.height())
-        Encart.actualiser(this)
+        Encart.toutActualiser(this); Widgets.apercus(this)
         ouvrirDepuis(intent)
     }
 
@@ -92,6 +94,7 @@ class MainActivity : Activity() {
 
     /** L'encart et le fond d'écran ouvrent l'histoire qu'ils affichent. */
     private fun ouvrirDepuis(i: Intent?) {
+        if (i?.getStringExtra("ecran") == "ondes" && ecran == Ecran.JOUR) { racine.postDelayed({ versOndes() }, 350); return }
         val n = i?.getIntExtra("histoire", -1) ?: -1
         if (n in jour.histoires.indices && ecran == Ecran.JOUR) { onde.but = n; onde.p = n.toFloat(); onde.v = 0f; onde.elan = .8f; suivre(); vue.reveiller() }
     }
@@ -227,15 +230,18 @@ class MainActivity : Activity() {
         val b = Palettes.bleu
         bouton = pilule("", b.coeur, -1) { basculerEncart() }
         verrou = colonne().apply {
-            mettre(texte("Sur ton écran de verrouillage", 23f, 2, b.encre).apply { gravity = Gravity.CENTER; isAccessibilityHeading = true })
-            mettre(texte("L’encart garde l’anecdote affichée. Le fond vivant en fait ton fond d’écran.", 17f, 0, b.encre).apply { gravity = Gravity.CENTER }, marge = 12f)
+            mettre(texte("Garde l’histoire sous les yeux", 23f, 2, b.encre).apply { gravity = Gravity.CENTER; isAccessibilityHeading = true })
+            mettre(texte("Sur l’écran verrouillé avec l’encart, ou partout avec le fond et les widgets.", 17f, 0, b.encre).apply { gravity = Gravity.CENTER }, marge = 12f)
             addView(View(context), LinearLayout.LayoutParams(1, 0, 1f))
-            mettre(bouton, h = px(56f)); mettre(pilule("Choisir le fond vivant", b.doux, b.encre) { choisirFond() }, h = px(56f), marge = 10f)
+            mettre(bouton, h = px(56f)); mettre(ligne().apply {
+                addView(pilule("Fond vivant", b.doux, b.encre) { choisirFond() }, LinearLayout.LayoutParams(0, px(56f), 1f).apply { marginEnd = px(10f) })
+                addView(pilule("Widgets", b.doux, b.encre) { choisirWidget() }, LinearLayout.LayoutParams(0, px(56f), 1f))
+            }, marge = 10f)
             visibility = View.INVISIBLE
         }
         racine.addView(verrou, zone(hautTexte, basTexte))
 
-        val tabs = listOf(Triple("Aujourd’hui", Ecran.JOUR, ::versJour), Triple("Mes ondes", Ecran.ONDES, ::versOndes), Triple("Verrouillage", Ecran.VERROU, ::versVerrou))
+        val tabs = listOf(Triple("Aujourd’hui", Ecran.JOUR, ::versJour), Triple("Mes ondes", Ecran.ONDES, ::versOndes), Triple("Écrans", Ecran.VERROU, ::versVerrou))
         val liste = mutableListOf<Pair<View, TextView>>()
         nav = ligne().apply {
             tabs.forEach { (nom, _, aller) ->
@@ -284,7 +290,7 @@ class MainActivity : Activity() {
 
     private fun garder(i: Int) {
         val id = jour.histoires[i].id
-        Memoire.garder(this, id, !Memoire.estGardee(this, id)); majGarder()
+        Memoire.garder(this, id, !Memoire.estGardee(this, id)); majGarder(); Encart.toutActualiser(this)
         onde.elan = 1f; vue.performHapticFeedback(HapticFeedbackConstants.CONFIRM); vue.reveiller()
     }
 
@@ -411,7 +417,7 @@ class MainActivity : Activity() {
     }
 
     private fun basculerEncart() {
-        if (Memoire.encart(this)) { Memoire.encart(this, false); Encart.retirer(this); majEncart(); return }
+        if (Memoire.encart(this)) { Memoire.encart(this, false); Encart.retirer(this); Encart.toutActualiser(this); majEncart(); return }
         if (checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) {
             requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), 1); return
         }
@@ -419,7 +425,7 @@ class MainActivity : Activity() {
     }
 
     private fun allumerEncart() {
-        Memoire.encart(this, true); Encart.actualiser(this); majEncart()
+        Memoire.encart(this, true); Encart.toutActualiser(this); majEncart()
         onde.elan = 1.2f; vue.performHapticFeedback(HapticFeedbackConstants.CONFIRM); vue.reveiller()
     }
 
@@ -437,6 +443,14 @@ class MainActivity : Activity() {
     private fun choisirFond() = try {
         startActivity(Intent(WallpaperManager.ACTION_CHANGE_LIVE_WALLPAPER).putExtra(WallpaperManager.EXTRA_LIVE_WALLPAPER_COMPONENT, ComponentName(this, FondVivant::class.java)))
     } catch (_: ActivityNotFoundException) { Toast.makeText(this, "Choisis Ricochet dans les fonds d’écran animés", Toast.LENGTH_LONG).show() }
+
+    private fun choisirWidget() {
+        val g = getSystemService(AppWidgetManager::class.java)
+        if (!g.isRequestPinAppWidgetSupported) { Toast.makeText(this, "Appuie longtemps sur ton écran d’accueil, puis Widgets", Toast.LENGTH_LONG).show(); return }
+        AlertDialog.Builder(this).setTitle("Quel widget ajouter ?")
+            .setItems(Widgets.modeles.map { it.nom }.toTypedArray()) { _, i -> g.requestPinAppWidget(ComponentName(this, Widgets.modeles[i].classe), null, null) }
+            .setNegativeButton("Annuler", null).show()
+    }
 
     // ---------- communs ----------
 
