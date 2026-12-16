@@ -100,6 +100,7 @@ Limites des notifications : une zone libre d'environ 48 dp repliée et 252 dp d�
 - **Kotlin natif, sans bibliothèque ajoutée** : appli légère, rien à mettre à jour en dehors d'Android.
 - **Un seul moteur d'ondes** (`Onde.kt`) dessine l'écran, le fond vivant et les images de l'encart. Il s'arrête dès que rien ne bouge, pour la batterie.
 - **Contenu séparé du code** : les histoires s'écrivent dans `outils/histoires/`, et `outils/contenu.py` vérifie l'ordre des dates et la longueur des textes.
+- **Livraison automatique** : une fois par jour, l'appli cherche de nouvelles histoires dans ce dépôt. Elle refuse un fichier incomplet et continue de marcher sans réseau.
 - **Jamais de jour à venir** : toutes les histoires sont dans l'appli, pour marcher hors ligne, mais chacune n'apparaît qu'à sa date. Une date sans contenu rejoue un jour déjà paru.
 - **GitHub Actions** : construction, essai complet sur un téléphone virtuel, puis publication de l'APK. La clé de signature est créée au premier passage et gardée dans une version « brouillon », visible par toi seul.
 

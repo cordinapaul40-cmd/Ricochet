@@ -18,6 +18,8 @@ Dans l'appli, onglet **Écrans** :
 
 Elles s'écrivent dans `outils/histoires/`, une ligne par histoire. Le format est expliqué en haut de `outils/contenu.py`. Lance ensuite `python3 outils/contenu.py`, qui les vérifie et les range dans l'appli. Chaque histoire n'apparaît qu'à sa date.
 
+Une fois le changement sur la branche principale, l'appli récupère les nouvelles histoires toute seule, dans la journée. Il ne faut réinstaller l'APK que pour de nouvelles fonctions.
+
 ## Documents
 
 - [Cahier des charges](docs/CAHIER-DES-CHARGES.md)
