@@ -27,7 +27,7 @@ class FondVivant : WallpaperService() {
 
         override fun onSurfaceChanged(s: SurfaceHolder, f: Int, w: Int, ht: Int) {
             super.onSurfaceChanged(s, f, w, ht); l = w; h = ht
-            onde.hauteur = ht / (w / 390f); onde.cy = onde.hauteur * .53f; mettreEnPage(); dessiner()
+            onde.hauteur = ht / (w / 390f); onde.cy = onde.hauteur * .44f; mettreEnPage(); dessiner()
         }
         override fun onSurfaceRedrawNeeded(s: SurfaceHolder) { super.onSurfaceRedrawNeeded(s); dessiner() }
 

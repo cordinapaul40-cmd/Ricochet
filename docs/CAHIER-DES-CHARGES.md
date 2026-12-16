@@ -97,16 +97,16 @@ Limites des notifications : une zone libre d'environ 48 dp repliée et 252 dp d�
 
 ## 6. Choix techniques
 
-- **Kotlin et Jetpack Compose**, plutôt qu'une page web dans une appli : gestes, animations et widgets sont natifs.
-- **Canvas Compose** pour les ondes, **WallpaperService** pour le fond vivant, **Room** pour les données locales, **Glance** pour les widgets, **WorkManager** pour les rappels.
-- **Contenu séparé du code** : un fichier JSON par jour, contrôlé automatiquement (date, deux sources, longueur, licence d'image).
-- **GitHub Actions** : tests, contrôle du contenu, puis APK signé. La clé de signature reste dans les secrets GitHub.
+- **Kotlin natif, sans bibliothèque ajoutée** : appli légère, rien à mettre à jour en dehors d'Android.
+- **Un seul moteur d'ondes** (`Onde.kt`) dessine l'écran, le fond vivant et les images de l'encart. Il s'arrête dès que rien ne bouge, pour la batterie.
+- **Contenu séparé du code** : les histoires s'écrivent dans `outils/contenu.py`, qui vérifie l'ordre des dates et la longueur des textes.
+- **GitHub Actions** : construction, essai complet sur un téléphone virtuel, puis publication de l'APK. La clé de signature est créée au premier passage et gardée dans une version « brouillon », visible par toi seul.
 
 ## 7. Contenu
 
 Cinq histoires par jour : 30 jours font 150 histoires et 30 ricochets. On s'arrête là pour juger, puis on complète mois par mois.
 
-1. Chaque texte : date vérifiée, deux sources, relecture.
+1. Chaque texte : date vérifiée, deux sources, relecture. Les huit premiers jours n'ont pour l'instant qu'une source par histoire.
 2. Images éventuelles : Wikimedia Commons, avec auteur et licence.
 3. On ne reprend aucun texte ni image de MEMO.
 
@@ -114,7 +114,7 @@ Cinq histoires par jour : 30 jours font 150 histoires et 30 ricochets. On s'arr�
 
 | Étape | Résultat |
 |---|---|
-| 1. Socle | Appli Android installable : Aujourd'hui, Ricochet, 7 jours de contenu |
-| 2. Verrouillage | Encart permanent, fond vivant, notifications |
-| 3. Mémoire | Mes ondes, Réviser, widgets |
+| 1. Socle (fait) | Aujourd'hui, Ricochet, Mes ondes, encart, fond vivant, 8 jours de contenu |
+| 2. Mémoire | Réviser, anneaux qui s'ajoutent quand on retient |
+| 3. Présence | Widgets d'accueil et de verrouillage, notifications du midi et du soir |
 | 4. Contenu | 30 jours complets |

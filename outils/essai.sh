@@ -40,6 +40,7 @@ adb shell am start -n $P/.MainActivity >/dev/null; sleep 3; toucher Verrouillage
 toucher "Set wallpaper"; sleep 3; cap 15-fond-choix
 toucher "Home and lock screens"; toucher "Home screen and lock screen"; sleep 4
 adb shell am start -n $P/.MainActivity >/dev/null; sleep 3; toucher Verrouillage; sleep 3; toucher "Retirer l’encart"; sleep 1
+adb shell settings put secure lockscreen_use_double_line_clock 0
 verrouiller; cap 16-fond-verrouille
 adb logcat -d -s AndroidRuntime:E > captures/plantages.txt; cat captures/plantages.txt
 ! grep -q "Process: $P" captures/plantages.txt
